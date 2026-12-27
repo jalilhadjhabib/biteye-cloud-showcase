@@ -27,11 +27,12 @@ A public page presents the platform with scroll-driven scenes: the pipeline rise
 <p align="center">
   <img src="assets/screens/cloud-landing-mobile.webp" width="30%" alt="Landing page on a phone">
   <img src="assets/screens/cloud-pipeline-mobile.webp" width="30%" alt="Pipeline on a phone">
-  <img src="assets/screens/cloud-invoice-or-coupon-mobile.webp" width="30%" alt="Invoice or coupon on a phone">
+  <img src="assets/screens/cloud-quote-to-invoice-mobile.webp" width="30%" alt="Quote to invoice on a phone">
 </p>
 <p align="center">
-  <img src="assets/screens/cloud-quote-to-invoice-mobile.webp" width="30%" alt="Quote to invoice on a phone">
+  <img src="assets/screens/cloud-invoice-or-coupon-mobile.webp" width="30%" alt="Invoice or coupon on a phone">
   <img src="assets/screens/cloud-modules-mobile.webp" width="30%" alt="Other modules on a phone">
+  <img src="assets/screens/cloud-sign-in-mobile.webp" width="30%" alt="Way in to the platform on a phone">
 </p>
 
 <sub>All companies, names and amounts shown are invented. The interface is in French.</sub>
